@@ -1,32 +1,32 @@
 class Tenx < Formula
   desc "Work on many tasks in parallel, each with its own git worktrees and its own Claude Code agent, and always know which one needs you"
   homepage "https://github.com/aluedeke/tenx"
-  version "0.52.1"
+  version "0.53.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/aluedeke/tenx/releases/download/v0.52.1/tenx-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "07b9eb9b53f676c0169dbb60e9eb869c201612e14fab93c1b48bb35c7daa1d2e"
+      url "https://github.com/aluedeke/tenx/releases/download/v0.53.0/tenx-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "216c44686e3dbc8e8310ebf06d917c9a318e3768b23e5e625cd47e4911fabff8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/aluedeke/tenx/releases/download/v0.52.1/tenx-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "c50cf56af4cb91032c124be3b1c8cd353e1bafcb0f1d703c7f3a87a710c4e8ba"
+      url "https://github.com/aluedeke/tenx/releases/download/v0.53.0/tenx-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "42ad4bb3d3477f7627d4b15bbc77dcceca8ebd39631741b924ae7bc9b69275d0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/aluedeke/tenx/releases/download/v0.52.1/tenx-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "8a1d18e7df2582e70a4e0964ae5adb0bee6a863e3e084df05795ee871ca6b6a0"
+      url "https://github.com/aluedeke/tenx/releases/download/v0.53.0/tenx-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "51b5384b81c56b72eec172e2a5db6661afa434bc950a95c4f383740b9ca9e145"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/aluedeke/tenx/releases/download/v0.52.1/tenx-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "72164332176ea24953986d3ee439ee081e1a188ae3a9fcc74a11ef85dfe001cd"
+      url "https://github.com/aluedeke/tenx/releases/download/v0.53.0/tenx-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "06d3664c29e2569b8aaee630b80f82741d6f713d80223d46ef656741f132f6c9"
     end
   end
   on_macos do
     on_arm do
       resource "tenx-app" do
-        url "https://github.com/aluedeke/tenx/releases/download/v0.52.1/tenx-app-aarch64-apple-darwin.tar.xz"
-        sha256 "8861330bd0022e5bbd91d5ad1b21ee93637a7152245d852deaf7218ffee3dbf4"
+        url "https://github.com/aluedeke/tenx/releases/download/v0.53.0/tenx-app-aarch64-apple-darwin.tar.xz"
+        sha256 "6508df4980fcbd577f0a0290beb911d4f8f6cbd0e83df8a7ca14e43ff5350d86"
       end
     end
   end
